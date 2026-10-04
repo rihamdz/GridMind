@@ -31,7 +31,7 @@ Projet en cours de cadrage.
 
 ## Avertissement
 
-GridMind est un projet étudiant. Les prévisions et recommandations fournies ne doivent pas être utilisées comme seules bases pour une décision opérationnelle critique.
+ Les prévisions et recommandations fournies ne doivent pas être utilisées comme seules bases pour une décision opérationnelle critique.
 
 ## Données et licences
 
